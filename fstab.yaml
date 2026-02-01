@@ -1,10 +1,14 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 mountpoints:
   /:
     url: "https://author-p130360-e1272151.adobeaemcloud.com/bin/franklin.delivery/adobe-rnd/aem-boilerplate-xwalk/main"
     type: "markup"
     suffix: ".html"
 =======
+=======
+mountpoints:
+>>>>>>> 2b2f952 (Update fstab.yaml)
 /: 
   url: https://author-p96753-e1523920.adobeaemcloud.com/bin/franklin.delivery/anushajuturi1999-dot/workshop-boilerplate/main
   type: "markup"
